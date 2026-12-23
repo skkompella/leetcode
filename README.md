@@ -4,9 +4,9 @@ Auto-synced from LeetCode and organized into a portfolio. Solutions live in [`so
 
 ## 📊 Summary
 
-**146 solved** &nbsp;·&nbsp; 🟢 13 Easy &nbsp;·&nbsp; 🟡 122 Medium &nbsp;·&nbsp; 🔴 11 Hard
+**147 solved** &nbsp;·&nbsp; 🟢 13 Easy &nbsp;·&nbsp; 🟡 123 Medium &nbsp;·&nbsp; 🔴 11 Hard
 
-_Last synced: 2026-12-22 15:21 UTC_
+_Last synced: 2026-12-23 15:18 UTC_
 
 ## ✅ Problems
 
@@ -82,6 +82,7 @@ _Last synced: 2026-12-22 15:21 UTC_
 | 238 | [Product of Array Except Self](solutions/0238-product-of-array-except-self) | 🟡 Medium | Array, Prefix Sum | Python |
 | 289 | [Game of Life](solutions/0289-game-of-life) | 🟡 Medium | Array, Matrix, Simulation | Python |
 | 295 | [Find Median from Data Stream](solutions/0295-find-median-from-data-stream) | 🔴 Hard | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream | Python |
+| 299 | [Bulls and Cows](solutions/0299-bulls-and-cows) | 🟡 Medium | Hash Table, String, Counting | Python |
 | 309 | [Best Time to Buy and Sell Stock with Cooldown](solutions/0309-best-time-to-buy-and-sell-stock-with-cooldown) | 🟡 Medium | Array, Dynamic Programming | Python |
 | 310 | [Minimum Height Trees](solutions/0310-minimum-height-trees) | 🟡 Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort | Python |
 | 322 | [Coin Change](solutions/0322-coin-change) | 🟡 Medium | Array, Dynamic Programming, Breadth-First Search | Python |
@@ -293,7 +294,7 @@ _Last synced: 2026-12-22 15:21 UTC_
 - [2850. Minimum Moves to Spread Stones Over Grid](solutions/2850-minimum-moves-to-spread-stones-over-grid)
 
 </details>
-<details><summary><b>String</b> (37)</summary>
+<details><summary><b>String</b> (38)</summary>
 
 - [3. Longest Substring Without Repeating Characters](solutions/0003-longest-substring-without-repeating-characters)
 - [5. Longest Palindromic Substring](solutions/0005-longest-palindromic-substring)
@@ -313,6 +314,7 @@ _Last synced: 2026-12-22 15:21 UTC_
 - [139. Word Break](solutions/0139-word-break)
 - [140. Word Break II](solutions/0140-word-break-ii)
 - [151. Reverse Words in a String](solutions/0151-reverse-words-in-a-string)
+- [299. Bulls and Cows](solutions/0299-bulls-and-cows)
 - [332. Reconstruct Itinerary](solutions/0332-reconstruct-itinerary)
 - [394. Decode String](solutions/0394-decode-string)
 - [399. Evaluate Division](solutions/0399-evaluate-division)
@@ -371,7 +373,7 @@ _Last synced: 2026-12-22 15:21 UTC_
 - [2385. Amount of Time for Binary Tree to Be Infected](solutions/2385-amount-of-time-for-binary-tree-to-be-infected)
 
 </details>
-<details><summary><b>Hash Table</b> (32)</summary>
+<details><summary><b>Hash Table</b> (33)</summary>
 
 - [1. Two Sum](solutions/0001-two-sum)
 - [3. Longest Substring Without Repeating Characters](solutions/0003-longest-substring-without-repeating-characters)
@@ -385,6 +387,7 @@ _Last synced: 2026-12-22 15:21 UTC_
 - [140. Word Break II](solutions/0140-word-break-ii)
 - [146. LRU Cache](solutions/0146-lru-cache)
 - [202. Happy Number](solutions/0202-happy-number)
+- [299. Bulls and Cows](solutions/0299-bulls-and-cows)
 - [347. Top K Frequent Elements](solutions/0347-top-k-frequent-elements)
 - [355. Design Twitter](solutions/0355-design-twitter)
 - [424. Longest Repeating Character Replacement](solutions/0424-longest-repeating-character-replacement)
@@ -694,8 +697,9 @@ _Last synced: 2026-12-22 15:21 UTC_
 - [1004. Max Consecutive Ones III](solutions/1004-max-consecutive-ones-iii)
 
 </details>
-<details><summary><b>Counting</b> (5)</summary>
+<details><summary><b>Counting</b> (6)</summary>
 
+- [299. Bulls and Cows](solutions/0299-bulls-and-cows)
 - [347. Top K Frequent Elements](solutions/0347-top-k-frequent-elements)
 - [451. Sort Characters By Frequency](solutions/0451-sort-characters-by-frequency)
 - [621. Task Scheduler](solutions/0621-task-scheduler)

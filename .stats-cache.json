@@ -117,6 +117,16 @@
     ],
     "title": "Binary Tree Right Side View"
   },
+  "bulls-and-cows": {
+    "difficulty": "Medium",
+    "id": "299",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "title": "Bulls and Cows"
+  },
   "capacity-to-ship-packages-within-d-days": {
     "difficulty": "Medium",
     "id": "1011",
