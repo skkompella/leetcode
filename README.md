@@ -6,7 +6,7 @@ Auto-synced from LeetCode and organized into a portfolio. Solutions live in [`so
 
 **147 solved** &nbsp;·&nbsp; 🟢 13 Easy &nbsp;·&nbsp; 🟡 123 Medium &nbsp;·&nbsp; 🔴 11 Hard
 
-_Last synced: 2026-12-23 15:18 UTC_
+_Last synced: 2026-12-24 15:10 UTC_
 
 ## ✅ Problems
 
